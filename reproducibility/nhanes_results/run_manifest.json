@@ -1,0 +1,60 @@
+{
+  "n_merged_adults": 5001,
+  "excluded_unknown_primary_outcomes": [
+    52293,
+    54401,
+    54680,
+    55671,
+    56417,
+    61065
+  ],
+  "n_primary": 4995,
+  "n_positive": 875,
+  "n_alternative": 4994,
+  "n_alternative_positive": 349,
+  "raw_sha256": {
+    "ARQ": "78596ae95bf2b2c75d1de48f4da98874a6cf717f97c2ebf3b7dc45c7a6a3b7c3",
+    "PAQ": "02d25e8312a36103ff6ed416dfd597fb109f5a299cc951477337ff8fe694aa84",
+    "DEMO": "78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07",
+    "BMX": "1fa42e07764037674c3f56e1e76f990e10c32245897597de3d731c57b91d869a"
+  },
+  "missing_features": {
+    "age": 0,
+    "sex": 0,
+    "bmi": 39,
+    "poverty_ratio": 485,
+    "sitting_minutes": 12,
+    "vigorous_work": 0,
+    "moderate_work": 0,
+    "walk_bicycle": 0,
+    "vigorous_recreation": 0,
+    "moderate_recreation": 1
+  },
+  "n_sitting_value_7_preserved": 1,
+  "selected": "hist_gradient_boosting",
+  "training_prevalence": 0.17517517517517517,
+  "baseline_brier": 0.14448883317752192,
+  "n_train": 2997,
+  "n_val": 999,
+  "n_test": 999,
+  "features": [
+    "age",
+    "sex",
+    "bmi",
+    "poverty_ratio",
+    "sitting_minutes",
+    "vigorous_work",
+    "moderate_work",
+    "walk_bicycle",
+    "vigorous_recreation",
+    "moderate_recreation"
+  ],
+  "alternative_selected": "logistic_regression",
+  "weighted_selected": "random_forest",
+  "python": "3.12.14",
+  "sklearn": "1.9.1",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.18.1",
+  "bootstrap_replicates": 1000
+}

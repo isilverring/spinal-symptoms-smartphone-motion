@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "nhanes_probability_metrics_recomputed": true,
+  "survey_split_membership_checked": true,
+  "training_prevalence_baseline_checked": true,
+  "sensing_raw_hour_independently_recomputed": true,
+  "conversion_hash_and_coverage_checked": true,
+  "sensing_training_only_label_cutoffs_checked": true,
+  "participant_disjointness_checked": true,
+  "predictor_future_outcome_exclusion_checked": true,
+  "validation_based_selection_checked": true
+}

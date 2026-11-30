@@ -1,0 +1,109 @@
+{
+  "source_doi": "10.5281/zenodo.6471045",
+  "raw_archive_md5": "023bd3ba4f4da4a8ad09ebeb4c2f89af",
+  "hourly_input_sha256": "851812bc95df6e440f28524476a28c63950aceef3a8a9884128dce05a0c0824f",
+  "n_hourly_rows": 880,
+  "n_daily_rows": 47,
+  "n_participants": 6,
+  "raw_to_hourly_conversion_reproduced": true,
+  "conversion_description": "hourly accelerometer norm summaries; see reconstruct_sensing.py",
+  "aggregation_timezone": "America/New_York (UTC-04:00 during the study week)",
+  "lookback": "three prior observed daily records; missing lags retained for training-only imputation",
+  "features": [
+    "event_count",
+    "activity_mean",
+    "activity_std",
+    "activity_max",
+    "night_observed_hours",
+    "observed_minutes_sum",
+    "accelerometer_samples_sum",
+    "weekend",
+    "event_count_lag1",
+    "event_count_lag2",
+    "event_count_lag3",
+    "activity_mean_lag1",
+    "activity_mean_lag2",
+    "activity_mean_lag3",
+    "activity_std_lag1",
+    "activity_std_lag2",
+    "activity_std_lag3",
+    "activity_max_lag1",
+    "activity_max_lag2",
+    "activity_max_lag3",
+    "night_observed_hours_lag1",
+    "night_observed_hours_lag2",
+    "night_observed_hours_lag3",
+    "observed_minutes_sum_lag1",
+    "observed_minutes_sum_lag2",
+    "observed_minutes_sum_lag3",
+    "accelerometer_samples_sum_lag1",
+    "accelerometer_samples_sum_lag2",
+    "accelerometer_samples_sum_lag3",
+    "weekend_lag1",
+    "weekend_lag2",
+    "weekend_lag3",
+    "night_quiet_proxy_lag1",
+    "night_quiet_proxy_lag2",
+    "night_quiet_proxy_lag3",
+    "day_quiet_proxy_lag1",
+    "day_quiet_proxy_lag2",
+    "day_quiet_proxy_lag3",
+    "event_count_rollmean_3",
+    "activity_mean_rollmean_3",
+    "activity_std_rollmean_3",
+    "activity_max_rollmean_3",
+    "night_observed_hours_rollmean_3",
+    "observed_minutes_sum_rollmean_3",
+    "accelerometer_samples_sum_rollmean_3",
+    "weekend_rollmean_3",
+    "night_quiet_proxy_rollmean_3",
+    "day_quiet_proxy_rollmean_3"
+  ],
+  "confidence_intervals": "not estimated: only two independent test participants",
+  "night_quiet_proxy": {
+    "n_total": 40,
+    "n_train": 21,
+    "n_val": 7,
+    "n_test": 12,
+    "train_participants": [
+      "gq36edfi",
+      "xwyd72l9",
+      "zg5uqa5l"
+    ],
+    "val_participants": [
+      "ubrmuu2r"
+    ],
+    "test_participants": [
+      "3si9xdvl",
+      "bn4j8yj9"
+    ],
+    "training_proxy_cutoff": 0.9933238220252857,
+    "n_train_positive": 6,
+    "n_val_positive": 4,
+    "n_test_positive": 8,
+    "validation_selection": "random_forest"
+  },
+  "day_quiet_proxy": {
+    "n_total": 40,
+    "n_train": 21,
+    "n_val": 7,
+    "n_test": 12,
+    "train_participants": [
+      "gq36edfi",
+      "xwyd72l9",
+      "zg5uqa5l"
+    ],
+    "val_participants": [
+      "ubrmuu2r"
+    ],
+    "test_participants": [
+      "3si9xdvl",
+      "bn4j8yj9"
+    ],
+    "training_proxy_cutoff": 0.9578008150164375,
+    "n_train_positive": 6,
+    "n_val_positive": 0,
+    "n_test_positive": 4,
+    "validation_selection": "not possible (one validation outcome class)"
+  }
+}

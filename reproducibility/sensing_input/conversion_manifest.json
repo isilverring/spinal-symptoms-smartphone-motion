@@ -1,0 +1,35 @@
+{
+  "source_doi": "10.5281/zenodo.6471045",
+  "raw_archive_md5": "023bd3ba4f4da4a8ad09ebeb4c2f89af",
+  "raw_archive_bytes": 747365918,
+  "transform": "accelerometer norm coefficient of variation and phone-quiescence transformation",
+  "accelerometer_files_processed": 902,
+  "raw_rows_read": 15055367,
+  "finite_rows_used": 15055367,
+  "timezone": "America/New_York",
+  "utc_offset_during_study": "-04:00",
+  "local_study_dates": [
+    "2022-03-21",
+    "2022-03-28"
+  ],
+  "hour_coverage_minimum_samples": 50,
+  "hour_coverage_minimum_recorded_minutes": 5,
+  "motion_formula": "sqrt(E[norm(a)^2]-E[norm(a)]^2)/E[norm(a)]",
+  "quiet_formula": "1/(1+movement_index)",
+  "clinical_validation": false,
+  "hourly_rows": 880,
+  "participants": [
+    "3si9xdvl",
+    "bn4j8yj9",
+    "gq36edfi",
+    "ubrmuu2r",
+    "xwyd72l9",
+    "zg5uqa5l"
+  ],
+  "discarded_hours": {
+    "insufficient_sample_coverage": 18,
+    "outside_local_study_dates": 4
+  },
+  "hourly_output_sha256": "851812bc95df6e440f28524476a28c63950aceef3a8a9884128dce05a0c0824f",
+  "wall_seconds": 23.89814840001054
+}

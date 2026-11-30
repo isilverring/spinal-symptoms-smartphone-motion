@@ -1,0 +1,8 @@
+Spinal Symptoms and Smartphone Motion: Computational Supplement
+Copyright 2026 Mohammad Alkandari and Abdulwahab Almusailem.
+
+The software implements secondary analyses of public datasets. NHANES public-use
+files are distributed by the National Center for Health Statistics. The Sample
+Beiwe Dataset, version 0.1, is distributed under CC BY 4.0. Third-party data
+retain their original terms. Dataset citations and attribution are recorded in
+reproducibility/DATA_ATTRIBUTION.md.

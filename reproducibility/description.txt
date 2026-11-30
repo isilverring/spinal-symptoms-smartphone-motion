@@ -1,0 +1,1 @@
+Computational supplement. Analysis code, variable definitions, derived data, split assignments and model results for historical spinal symptom classification in NHANES 2009-2010 and next-day smartphone-motion prediction in the 2022 Sample Beiwe Dataset.
